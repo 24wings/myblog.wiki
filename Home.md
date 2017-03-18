@@ -1,4 +1,12 @@
-欢迎来到刺月无影的wiki项目,这里有着一个浅薄的人努力踮起脚跟看世界的愿景。本人对javascript和黑客精神着迷,同样对世界上最流行的typescript,angular2,ionic等保持热切的关注和学习。
+欢迎来到刺月无影的wiki项目,这里有着一个浅薄的人努力踮起脚跟看世界的愿景。
+感兴趣的领域
+* javascript,typescript
+* angularjs,angular2
+* ionic1,ionic2
+* nodejs,mongodb
+* 网络爬虫
+* web安全
+
 
 ---------
 
